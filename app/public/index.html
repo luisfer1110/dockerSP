@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrio - Industrial & Factory</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="16x16" href="site/industrio/img/favicon/favicon-16x16.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="site/industrio/css/bootstrap.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="site/industrio/css/font-awesome.min.css">
+    
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="site/industrio/css/animate.min.css">
+    
+    <!-- Owl Carousel -->
+    <link rel="stylesheet" href="site/industrio/css/owl.carousel.css">
+    <link rel="stylesheet" href="site/industrio/css/owl.theme.default.min.css">
+    
+    <!-- BX Slider -->
+    <link rel="stylesheet" href="site/industrio/css/jquery.bxslider.min.css">
+    
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" href="site/industrio/css/magnific-popup.css">
+    
+    <!-- Custom Icons -->
+    <link rel="stylesheet" href="site/industrio/plugins/industrio-icon/style.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="site/industrio/css/style.css">
+    
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="site/industrio/css/responsive.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    
+    <!-- WOW.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+    
+    <!-- Custom Styles -->
+    <style>
+        :root {
+            --primary-color: #ff5e14;
+            --dark-color: #333333;
+            --light-gray: #f8f9fa;
+            --white: #ffffff;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+        
+        .main-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .main-slider {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .slide-item {
+            position: relative;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+        }
+        
+        .slide-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+        }
+        
+        .slide-content {
+            position: relative;
+            z-index: 2;
+            color: var(--white);
+        }
+        
+        .slide-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .slide-title .highlight {
+            color: var(--primary-color);
+            font-style: italic;
+        }
+        
+        .slide-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .btn-primary-custom {
+            background: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            color: var(--white);
+            padding: 12px 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary-custom:hover {
+            background: transparent;
+            color: var(--primary-color);
+        }
+        
+        .diagonal-stripe {
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: var(--white);
+            transform: skewY(-2deg);
+            z-index: 3;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--dark-color);
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 50px;
+        }
+        
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .counter-item {
+            text-align: center;
+            color: var(--white);
+            margin-bottom: 30px;
+        }
+        
+        .counter-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .counter-text {
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        
+        .team-member {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .team-image {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .team-image img {
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .team-image:hover img {
+            transform: scale(1.1);
+        }
+        
+        .social-links {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .team-image:hover .social-links {
+            opacity: 1;
+        }
+        
+        .testimonial-item {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin: 20px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+        
+        .video-section {
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+        }
+        
+        .video-content {
+            position: relative;
+            z-index: 2;
+            color: var(--white);
+        }
+        
+        .play-button {
+            display: inline-block;
+            width: 80px;
+            height: 80px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            line-height: 80px;
+            font-size: 2rem;
+            color: var(--white);
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+        }
+        
+        .play-button:hover {
+            transform: scale(1.1);
+            color: var(--white);
+        }
+        
+        .footer {
+            background: #1a1a1a;
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+        
+        .footer-widget h4 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        
+        .footer-widget ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-widget ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-widget ul li a {
+            color: #ccc;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-widget ul li a:hover {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+            font-size: 1.2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background: var(--dark-color);
+            color: var(--white);
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            .slide-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .main-header {
+                position: relative;
+            }
+            
+            .main-slider {
+                height: 70vh;
+            }
+            
+            .slide-item {
+                height: 70vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    <img src="site/industrio/img/logo1-1.png" alt="Industrio" height="50">
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#team">Equipo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonials">Testimonios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-primary-custom ml-3" href="#quote">Cotizar</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slider -->
+    <section id="home" class="main-slider">
+        <div class="slide-item" style="background-image: url('site/industrio/img/banner-2-1.jpg');">
+            <div class="slide-overlay"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="slide-content">
+                            <h1 class="slide-title wow fadeInUp" data-wow-delay="0.3s">
+                                Experiencia y <span class="highlight">seguridad</span>
+                            </h1>
+                            <p class="slide-subtitle wow fadeInUp" data-wow-delay="0.5s">
+                                Equipo profesional y tecnología de punta para la industria alimentaria
+                            </p>
+                            <a href="#about" class="btn btn-primary-custom wow fadeInUp" data-wow-delay="0.7s">
+                                Explorar <i class="fa fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Diagonal Stripe -->
+        <div class="diagonal-stripe"></div>
+        
+        <!-- Logo Overlay -->
+        <div class="container" style="position: absolute; bottom: 100px; left: 50%; transform: translateX(-50%); z-index: 4;">
+            <div class="text-center">
+                <img src="site/industrio/img/logo2-1.png" alt="Industrio Logo" style="height: 80px; opacity: 0.9;">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="section-title wow fadeInUp">Sobre Nosotros</h2>
+                        <p class="section-subtitle wow fadeInUp" data-wow-delay="0.2s">
+                            Somos líderes en la fabricación de equipos industriales para la industria alimentaria, 
+                            con más de 25 años de experiencia en el mercado.
+                        </p>
+                        <p class="wow fadeInUp" data-wow-delay="0.4s">
+                            Nuestro compromiso es brindar soluciones innovadoras y de alta calidad que cumplan 
+                            con los más altos estándares de la industria. Trabajamos con tecnología de punta 
+                            y un equipo altamente capacitado.
+                        </p>
+                        <div class="row mt-4">
+                            <div class="col-sm-6">
+                                <div class="feature-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <i class="fa fa-check-circle text-primary mr-2"></i>
+                                    <span>Calidad Certificada</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="feature-item wow fadeInUp" data-wow-delay="0.8s">
+                                    <i class="fa fa-check-circle text-primary mr-2"></i>
+                                    <span>Soporte 24/7</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image wow fadeInRight">
+                        <img src="site/industrio/img/about-2-1.jpg" alt="About Us" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title wow fadeInUp">Nuestros Servicios</h2>
+                    <p class="section-subtitle wow fadeInUp" data-wow-delay="0.2s">
+                        Ofrecemos una amplia gama de servicios especializados para la industria alimentaria
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-center wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="service-icon">
+                            <i class="fa fa-cogs"></i>
+                        </div>
+                        <h4>Fabricación Industrial</h4>
+                        <p>Equipos de alta calidad para la industria alimentaria con tecnología de punta y materiales resistentes.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-center wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="service-icon">
+                            <i class="fa fa-wrench"></i>
+                        </div>
+                        <h4>Mantenimiento</h4>
+                        <p>Servicio técnico especializado y mantenimiento preventivo para garantizar el óptimo funcionamiento.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-center wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="service-icon">
+                            <i class="fa fa-shield"></i>
+                        </div>
+                        <h4>Garantía Total</h4>
+                        <p>Respaldo completo en todos nuestros productos con garantía extendida y soporte técnico 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="section-padding counter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="counter-item text-center wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="counter-number" data-count="250">0</div>
+                        <div class="counter-label">Proyectos Completados</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="counter-item text-center wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="counter-number" data-count="150">0</div>
+                        <div class="counter-label">Clientes Satisfechos</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="counter-item text-center wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="counter-number" data-count="25">0</div>
+                        <div class="counter-label">Años de Experiencia</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="counter-item text-center wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="counter-number" data-count="50">0</div>
+                        <div class="counter-label">Especialistas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title wow fadeInUp">Nuestros Proyectos</h2>
+                    <p class="section-subtitle wow fadeInUp" data-wow-delay="0.2s">
+                        Algunos de nuestros proyectos más destacados en la industria alimentaria
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-item wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="project-image">
+                            <img src="site/industrio/img/project-1-1.jpg" alt="Proyecto 1" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-content">
+                                    <h5>Línea de Producción</h5>
+                                    <p>Automatización completa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-item wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="project-image">
+                            <img src="site/industrio/img/project-1-2.jpg" alt="Proyecto 2" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-content">
+                                    <h5>Sistema de Envasado</h5>
+                                    <p>Tecnología avanzada</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-item wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="project-image">
+                            <img src="site/industrio/img/project-1-3.jpg" alt="Proyecto 3" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-content">
+                                    <h5>Control de Calidad</h5>
+                                    <p>Sistemas integrados</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section-padding" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title wow fadeInUp">Nuestro Equipo</h2>
+                    <p class="section-subtitle wow fadeInUp" data-wow-delay="0.2s">
+                        Profesionales altamente capacitados con años de experiencia en la industria
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="team-image">
+                            <img src="site/industrio/img/team-1-1.png" alt="Team Member" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-facebook"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-twitter"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <h5>Carlos Mendoza</h5>
+                        <p>Ingeniero Jefe</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="team-image">
+                            <img src="site/industrio/img/team-1-2.png" alt="Team Member" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-facebook"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-twitter"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <h5>Ana García</h5>
+                        <p>Directora de Calidad</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="team-image">
+                            <img src="site/industrio/img/team-1-3.png" alt="Team Member" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-facebook"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-twitter"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <h5>Miguel Torres</h5>
+                        <p>Especialista en Automatización</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member wow fadeInUp" data-wow-delay="0.9s">
+                        <div class="team-image">
+                            <img src="site/industrio/img/team-1-4.png" alt="Team Member" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-facebook"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary mr-1"><i class="fa fa-twitter"></i></a>
+                                <a href="#" class="btn btn-sm btn-primary"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <h5>Laura Ruiz</h5>
+                        <p>Gerente de Proyectos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title wow fadeInUp">Testimonios</h2>
+                    <p class="section-subtitle wow fadeInUp" data-wow-delay="0.2s">
+                        Lo que dicen nuestros clientes sobre nuestros servicios
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="testimonials-carousel owl-carousel">
+                        <div class="testimonial-item">
+                            <div class="testimonial-text">
+                                "Excelente servicio y productos de alta calidad. Han superado nuestras expectativas 
+                                en cada proyecto. Su equipo es altamente profesional y comprometido."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="site/industrio/img/testi-1-1.jpg" alt="Cliente" class="author-image">
+                                <div>
+                                    <h6>Roberto Silva</h6>
+                                    <small>Director General, Alimentos del Norte</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-item">
+                            <div class="testimonial-text">
+                                "La implementación de sus sistemas ha mejorado significativamente nuestra 
+                                productividad. Recomendamos ampliamente sus servicios."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="site/industrio/img/testi-1-2.jpg" alt="Cliente" class="author-image">
+                                <div>
+                                    <h6>María González</h6>
+                                    <small>Gerente de Producción, Lácteos Premium</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-item">
+                            <div class="testimonial-text">
+                                "Profesionalismo y calidad en cada detalle. Sus equipos funcionan perfectamente 
+                                y el soporte técnico es excepcional."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="site/industrio/img/testi-1-3.jpg" alt="Cliente" class="author-image">
+                                <div>
+                                    <h6>José Martínez</h6>
+                                    <small>CEO, Procesados Industriales</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video CTA Section -->
+    <section class="video-section" style="background-image: url('site/industrio/img/project-video-box-bg.jpg');">
+        <div class="video-overlay"></div>
+        <div class="container">
+            <div class="video-content">
+                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="play-button popup-youtube">
+                    <i class="fa fa-play"></i>
+                </a>
+                <h3 class="wow fadeInUp">Conoce Nuestros Procesos</h3>
+                <p class="wow fadeInUp" data-wow-delay="0.2s">
+                    Descubre cómo fabricamos equipos de alta calidad para la industria alimentaria
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section-padding newsletter-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="newsletter-content text-white">
+                        <h3 class="wow fadeInUp">Mantente Informado</h3>
+                        <p class="wow fadeInUp" data-wow-delay="0.2s">
+                            Suscríbete a nuestro boletín para recibir las últimas noticias y actualizaciones
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="newsletter-form wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                            <div class="input-group-append">
+                                <button class="btn btn-dark" type="submit">Suscribirse</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <img src="site/industrio/img/logo2-1.png" alt="Industrio" class="mb-3" height="60">
+                        <p>Líderes en fabricación de equipos industriales para la industria alimentaria con más de 25 años de experiencia.</p>
+                        <div class="social-links mt-3">
+                            <a href="#" class="mr-3"><i class="fa fa-facebook"></i></a>
+                            <a href="#" class="mr-3"><i class="fa fa-twitter"></i></a>
+                            <a href="#" class="mr-3"><i class="fa fa-linkedin"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Enlaces Rápidos</h4>
+                        <ul>
+                            <li><a href="#home">Inicio</a></li>
+                            <li><a href="#about">Nosotros</a></li>
+                            <li><a href="#services">Servicios</a></li>
+                            <li><a href="#projects">Proyectos</a></li>
+                            <li><a href="#team">Equipo</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Servicios</h4>
+                        <ul>
+                            <li><a href="#">Fabricación de Equipos</a></li>
+                            <li><a href="#">Mantenimiento Industrial</a></li>
+                            <li><a href="#">Consultoría Técnica</a></li>
+                            <li><a href="#">Automatización</a></li>
+                            <li><a href="#">Soporte 24/7</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h4>Contacto</h4>
+                        <div class="contact-info">
+                            <p><i class="fa fa-map-marker mr-2"></i> Av. Industrial 123, Ciudad Industrial</p>
+                            <p><i class="fa fa-phone mr-2"></i> +52 (55) 1234-5678</p>
+                            <p><i class="fa fa-envelope mr-2"></i> info@industriasp.com</p>
+                            <p><i class="fa fa-clock-o mr-2"></i> Lun - Vie: 8:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4" style="border-color: #333;">
+            
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p>&copy; 2024 IndustriaSP. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#home" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="site/industrio/js/jquery.js"></script>
+    <script src="site/industrio/js/bootstrap.min.js"></script>
+    <!-- Revolution Slider -->
+    <script src="site/industrio/plugins/revolution/js/jquery.themepunch.revolution.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/jquery.themepunch.tools.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.actions.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.carousel.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.kenburn.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.layeranimation.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.migration.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.navigation.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.parallax.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.slideanims.min.js"></script>
+    <script src="site/industrio/plugins/revolution/js/extensions/revolution.extension.video.min.js"></script>
+    <!-- Owl Carousel -->
+    <script src="site/industrio/js/owl.carousel.min.js"></script>
+    <!-- Wow -->
+    <script src="site/industrio/js/wow.js"></script>
+    <!-- Appear -->
+    <script src="site/industrio/js/appear.js"></script>
+    <!-- Count To -->
+    <script src="site/industrio/js/count-to.js"></script>
+    <!-- Magnific Popup -->
+    <script src="site/industrio/js/jquery.magnific-popup.min.js"></script>
+    <script src="site/industrio/js/jquery.countTo.js"></script>
+    <script src="site/industrio/js/jquery.appear.js"></script>
+    <script src="site/industrio/js/wow.min.js"></script>
+    
+    <!-- Additional Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+    
+    <!-- Main Script -->
+    <script src="site/industrio/js/script.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/custom.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        $(document).ready(function() {
+            // Initialize WOW.js
+            new WOW().init();
+            
+            // Smooth scrolling
+            $('a[href^="#"]').on('click', function(event) {
+                var target = $(this.getAttribute('href'));
+                if( target.length ) {
+                    event.preventDefault();
+                    $('html, body').stop().animate({
+                        scrollTop: target.offset().top - 70
+                    }, 1000);
+                }
+            });
+            
+            // Header scroll effect
+            $(window).scroll(function() {
+                if ($(this).scrollTop() > 100) {
+                    $('.main-header').addClass('scrolled');
+                    $('.back-to-top').addClass('show');
+                } else {
+                    $('.main-header').removeClass('scrolled');
+                    $('.back-to-top').removeClass('show');
+                }
+            });
+            
+            // Counter animation
+            $('.counter-number').each(function() {
+                var $this = $(this);
+                var countTo = $this.attr('data-count');
+                
+                $({ countNum: $this.text()}).animate({
+                    countNum: countTo
+                }, {
+                    duration: 2000,
+                    easing: 'linear',
+                    step: function() {
+                        $this.text(Math.floor(this.countNum));
+                    },
+                    complete: function() {
+                        $this.text(this.countNum);
+                    }
+                });
+            });
+            
+            // Testimonials carousel
+            $('.testimonials-carousel').owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+            
+            // Magnific Popup for video
+            $('.popup-youtube').magnificPopup({
+                type: 'iframe',
+                mainClass: 'mfp-fade',
+                removalDelay: 160,
+                preloader: false,
+                fixedContentPos: false
+            });
+            
+            // Project hover effects
+            $('.project-item').hover(
+                function() {
+                    $(this).find('.project-overlay').fadeIn(300);
+                },
+                function() {
+                    $(this).find('.project-overlay').fadeOut(300);
+                }
+            );
+            
+            // Newsletter form
+            $('.newsletter-form').on('submit', function(e) {
+                e.preventDefault();
+                var email = $(this).find('input[type="email"]').val();
+                if (email) {
+                    alert('¡Gracias por suscribirte! Te mantendremos informado.');
+                    $(this).find('input[type="email"]').val('');
+                }
+            });
+        });
+    </script>
+    
+    <style>
+        .project-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        
+        .project-image {
+            position: relative;
+        }
+        
+        .project-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 94, 20, 0.9);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .project-content {
+            color: white;
+        }
+        
+        .project-content h5 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .scrolled {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+        }
+        
+        .newsletter-form .form-control {
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50px 0 0 50px;
+        }
+        
+        .newsletter-form .btn {
+            border-radius: 0 50px 50px 0;
+            padding: 15px 30px;
+            border: none;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--dark-color);
+            transform: translateY(-3px);
+        }
+    </style>
+</body>
+</html>

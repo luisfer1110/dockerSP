@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es" class="">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Panel de Administración | Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <link rel="shortcut icon" href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/images/favicon.png" type="image/x-icon" />
+    <meta name="theme-color" content="#0f2848" />
+    <!-- Ultra Admin core CSS -->
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/pace/pace-theme-flash.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/css/bootstrap-theme.min.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/fonts/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/css/animate.min.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/perfect-scrollbar/perfect-scrollbar.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/css/style.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/css/responsive.css" rel="stylesheet" />
+    <!-- Custom overrides -->
+    <link href="assets/css/admin.css" rel="stylesheet" />
+  </head>
+  <body class="">
+    <!-- Topbar -->
+    <div class="page-topbar" role="banner">
+      <div class="logo-area">
+        <a href="index.html" class="navbar-brand" aria-label="Inicio panel">
+          <img src="assets/img/logo-industriasp.svg" alt="IndustriaSP" height="28" loading="lazy" />
+        </a>
+      </div>
+      <div class="quick-area">
+        <div class="pull-left">
+          <ul class="info-menu left-links list-inline list-unstyled">
+            <li class="sidebar-toggle-wrap">
+              <a href="#" data-toggle="sidebar" class="sidebar_toggle"><i class="fa fa-bars"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="page-sidebar" role="navigation" aria-label="Menú principal">
+      <div class="sidebar-inner">
+        <div class="sidebar-menu">
+          <ul class="menu">
+            <li class="active"><a href="index.html"><i class="fa fa-dashboard" aria-hidden="true"></i><span class="title">Dashboard</span></a></li>
+            <li><a href="productos.html"><i class="fa fa-cubes" aria-hidden="true"></i><span class="title">Productos</span></a></li>
+            <li><a href="cotizaciones.html"><i class="fa fa-file-text-o" aria-hidden="true"></i><span class="title">Cotizaciones</span></a></li>
+            <li><a href="pedidos.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span class="title">Pedidos</span></a></li>
+            <li><a href="clientes.html"><i class="fa fa-address-book" aria-hidden="true"></i><span class="title">Clientes</span></a></li>
+            <li><a href="inventario.html"><i class="fa fa-archive" aria-hidden="true"></i><span class="title">Inventario</span></a></li>
+            <li><a href="reportes.html"><i class="fa fa-bar-chart" aria-hidden="true"></i><span class="title">Reportes</span></a></li>
+            <li><a href="users.html"><i class="fa fa-users" aria-hidden="true"></i><span class="title">Usuarios</span></a></li>
+            <li><a href="settings.html"><i class="fa fa-cogs" aria-hidden="true"></i><span class="title">Configuración</span></a></li>
+            <li><a href="activity.html"><i class="fa fa-list" aria-hidden="true"></i><span class="title">Actividad</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <section id="main-content" role="main">
+      <section class="wrapper main-wrapper" style=''>
+        <div class="col-md-12">
+          <div class="page-title">
+            <div class="pull-left">
+              <h1 class="title">Dashboard</h1>
+              <p class="sub-title">Métricas clave del sistema</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI cards -->
+        <div class="row kpi-row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="tile-progress tile-primary">
+              <div class="tile-header"><h3>Ventas de hoy</h3><span>Monto estimado</span></div>
+              <div class="tile-progressbar"><div class="sparkline" data-points="12,15,14,18,22,20,25" aria-hidden="true"></div></div>
+              <div class="tile-footer"><h4 class="value" aria-live="polite">$ 18,450</h4></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="tile-progress tile-success">
+              <div class="tile-header"><h3>Pedidos abiertos</h3><span>Últimos 7 días</span></div>
+              <div class="tile-progressbar"><div class="sparkline" data-points="3,4,7,6,8,9,10" aria-hidden="true"></div></div>
+              <div class="tile-footer"><h4 class="value">86</h4></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="tile-progress tile-warning">
+              <div class="tile-header"><h3>Cotizaciones en curso</h3><span>Este mes</span></div>
+              <div class="tile-progressbar"><div class="sparkline" data-points="9,7,8,6,7,8,9" aria-hidden="true"></div></div>
+              <div class="tile-footer"><h4 class="value">42</h4></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="tile-progress tile-danger">
+              <div class="tile-header"><h3>Stock bajo</h3><span>SKUs por revisar</span></div>
+              <div class="tile-progressbar"><div class="sparkline" data-points="2,1,3,2,4,2,3" aria-hidden="true"></div></div>
+              <div class="tile-footer"><h4 class="value">12</h4></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- System health and quick links -->
+        <div class="row">
+          <div class="col-md-8">
+            <div class="panel panel-default">
+              <div class="panel-heading"><h3 class="panel-title">Salud del sistema</h3></div>
+              <div class="panel-body">
+                <ul class="list-unstyled system-health">
+                  <li><i class="fa fa-check text-success"></i> Base de datos conectada</li>
+                  <li><i class="fa fa-check text-success"></i> Servicio de correo configurado</li>
+                  <li><i class="fa fa-exclamation-triangle text-warning"></i> 1 tarea programada con retraso</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="panel panel-default">
+              <div class="panel-heading"><h3 class="panel-title">Accesos rápidos</h3></div>
+              <div class="panel-body quick-links">
+                <a href="users.html" class="btn btn-primary btn-block"><i class="fa fa-user"></i> Crear usuario</a>
+                <a href="settings.html" class="btn btn-default btn-block"><i class="fa fa-cog"></i> Configuración</a>
+                <a href="activity.html" class="btn btn-default btn-block"><i class="fa fa-list"></i> Ver actividad</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Core JS (placed at end for performance) -->
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/jquery-1.11.2.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/sparkline-chart/jquery.sparkline.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/scripts.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>

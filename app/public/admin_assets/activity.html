@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Panel de Administración | Registros de actividad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/fonts/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/admin.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="page-topbar">
+      <div class="logo-area"><a href="index.html" class="navbar-brand">IndustriaSP Admin</a></div>
+      <div class="quick-area">
+        <div class="pull-left">
+          <ul class="info-menu left-links list-inline list-unstyled">
+            <li class="sidebar-toggle-wrap">
+              <a href="#" data-toggle="sidebar" class="sidebar_toggle"><i class="fa fa-bars"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-menu">
+          <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-dashboard"></i><span class="title">Dashboard</span></a></li>
+            <li><a href="users.html"><i class="fa fa-users"></i><span class="title">Gestión de usuarios</span></a></li>
+            <li><a href="settings.html"><i class="fa fa-cogs"></i><span class="title">Configuración</span></a></li>
+            <li class="active"><a href="activity.html"><i class="fa fa-list"></i><span class="title">Registros de actividad</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <section id="main-content">
+      <section class="wrapper main-wrapper">
+        <div class="col-md-12">
+          <div class="page-title">
+            <div class="pull-left">
+              <h1 class="title">Registros de actividad</h1>
+              <p class="sub-title">Auditoría y eventos recientes</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel panel-default">
+          <div class="panel-heading">
+            <div class="row">
+              <div class="col-sm-6">
+                <div class="input-group" style="max-width:320px;">
+                  <input type="text" id="activityQuery" class="form-control" placeholder="Filtrar por usuario o acción" />
+                  <span class="input-group-btn"><button class="btn btn-default" id="btnFilter"><i class="fa fa-filter"></i></button></span>
+                </div>
+              </div>
+              <div class="col-sm-6 text-right">
+                <button class="btn btn-default" id="btnExport"><i class="fa fa-file-text"></i> Exportar</button>
+              </div>
+            </div>
+          </div>
+          <div class="panel-body">
+            <ul class="timeline">
+              <li>
+                <div class="timeline-badge primary"><i class="fa fa-user"></i></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h4 class="timeline-title">Login exitoso</h4>
+                    <p><small class="text-muted"><i class="fa fa-clock-o"></i> 10:32, por Juan Pérez</small></p>
+                  </div>
+                  <div class="timeline-body"><p>Usuario accede al panel de administración.</p></div>
+                </div>
+              </li>
+              <li class="timeline-inverted">
+                <div class="timeline-badge warning"><i class="fa fa-cog"></i></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h4 class="timeline-title">Cambio de configuración</h4>
+                    <p><small class="text-muted"><i class="fa fa-clock-o"></i> 09:18, por María López</small></p>
+                  </div>
+                  <div class="timeline-body"><p>Actualiza parámetros de SMTP.</p></div>
+                </div>
+              </li>
+              <li>
+                <div class="timeline-badge success"><i class="fa fa-users"></i></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h4 class="timeline-title">Nuevo usuario creado</h4>
+                    <p><small class="text-muted"><i class="fa fa-clock-o"></i> 08:55, por Admin</small></p>
+                  </div>
+                  <div class="timeline-body"><p>Se crea la cuenta de "soporte@industriasp".</p></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/jquery-1.11.2.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/scripts.js"></script>
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>
+

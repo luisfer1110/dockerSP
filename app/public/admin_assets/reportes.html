@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>IndustriaSP Admin | Reportes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/fonts/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link href="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/admin.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="page-topbar" role="banner">
+      <div class="logo-area"><a href="index.html" class="navbar-brand"><img src="assets/img/logo-industriasp.svg" alt="IndustriaSP" height="28" loading="lazy" /></a></div>
+    </div>
+    <div class="page-sidebar" role="navigation" aria-label="Menú principal">
+      <div class="sidebar-inner"><div class="sidebar-menu">
+        <ul class="menu">
+          <li><a href="index.html"><i class="fa fa-dashboard"></i><span class="title">Dashboard</span></a></li>
+          <li><a href="productos.html"><i class="fa fa-cubes"></i><span class="title">Productos</span></a></li>
+          <li><a href="cotizaciones.html"><i class="fa fa-file-text-o"></i><span class="title">Cotizaciones</span></a></li>
+          <li><a href="pedidos.html"><i class="fa fa-shopping-cart"></i><span class="title">Pedidos</span></a></li>
+          <li><a href="clientes.html"><i class="fa fa-address-book"></i><span class="title">Clientes</span></a></li>
+          <li><a href="inventario.html"><i class="fa fa-archive"></i><span class="title">Inventario</span></a></li>
+          <li class="active"><a href="reportes.html"><i class="fa fa-bar-chart"></i><span class="title">Reportes</span></a></li>
+          <li><a href="users.html"><i class="fa fa-users"></i><span class="title">Usuarios</span></a></li>
+          <li><a href="settings.html"><i class="fa fa-cogs"></i><span class="title">Configuración</span></a></li>
+          <li><a href="activity.html"><i class="fa fa-list"></i><span class="title">Actividad</span></a></li>
+        </ul>
+      </div></div>
+    </div>
+    <section id="main-content" role="main">
+      <section class="wrapper main-wrapper">
+        <div class="page-title"><div class="pull-left"><h1 class="title">Reportes</h1><p class="sub-title">Análisis y exportación</p></div></div>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="panel panel-default">
+              <div class="panel-heading"><h3 class="panel-title">Ventas por mes</h3></div>
+              <div class="panel-body"><div id="chart-sales" style="height:220px"></div></div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="panel panel-default">
+              <div class="panel-heading"><h3 class="panel-title">Pedidos por estado</h3></div>
+              <div class="panel-body"><div id="chart-orders" style="height:220px"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel panel-default">
+          <div class="panel-heading"><h3 class="panel-title">Exportaciones</h3></div>
+          <div class="panel-body">
+            <button class="btn btn-default"><i class="fa fa-file-excel-o"></i> Exportar a Excel</button>
+            <button class="btn btn-default"><i class="fa fa-file-pdf-o"></i> Exportar a PDF</button>
+          </div>
+        </div>
+      </section>
+    </section>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/jquery-1.11.2.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="ultra-admin-barebone/ultra-admin-barebone-BS3-4.4/assets/js/scripts.js"></script>
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>

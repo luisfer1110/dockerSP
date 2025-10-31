@@ -1,0 +1,51 @@
+/* Dashboard responsive layout and overflow handling */
+
+.admin-main {
+  min-height: 100vh;
+}
+
+/* Card tables: prevent overflow with vertical scroll, keep header visible */
+.table-section .table-scroll {
+  max-height: 42vh;
+  overflow-y: auto;
+}
+.table-section thead th {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1;
+}
+
+/* Spacing consistency */
+.card .card-header {
+  padding: 0.75rem 1rem;
+}
+.card .card-body {
+  padding: 0.75rem 1rem;
+}
+
+/* KPI cards: ensure wrap and spacing on small screens */
+.kpi-row .card {
+  height: 100%;
+}
+
+/* Media queries */
+@media (max-width: 575.98px) {
+  .table-section .table-scroll { max-height: 50vh; }
+  .card .card-title { font-size: 1rem; }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .table-section .table-scroll { max-height: 48vh; }
+}
+
+@media (min-width: 992px) {
+  .table-section .table-scroll { max-height: 45vh; }
+}
+
+/* Avoid horizontal overflow in tables */
+.table-responsive { overflow-x: auto; }
+
+/* Utility for clear visual hierarchy */
+.badge { white-space: nowrap; }
+
