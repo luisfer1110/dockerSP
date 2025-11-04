@@ -1,0 +1,21 @@
+# Archivos grandes y paquetes de diseño que no deben versionarse
+*.zip
+admin_design/
+recursos_diseno/
+
+# Dependencias y build comunes
+node_modules/
+vendor/
+
+# Entornos y cache
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+storage/*.log
+
