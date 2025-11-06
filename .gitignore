@@ -10,6 +10,8 @@ vendor/
 # Entornos y cache
 .env
 .env.*
+!.env.example
+!app/.env.example
 .DS_Store
 Thumbs.db
 .vscode/
@@ -18,4 +20,3 @@ Thumbs.db
 # Logs
 *.log
 storage/*.log
-
